@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>I-35 Roadside | Mobile trailer and pickup repair, Dallas to Denton, 24 hours</title>
-<meta name="description" content="Mobile repair for flatbed, gooseneck and hot shot trailers and Ford, Ram and Chevy pickups. Tires, brakes, leaf springs, wiring, oil changes. Dallas, Denton and I-35, 24 hours. (945) 385-7272.">
+<title>Mobile Diesel Mechanic &amp; Trailer Repair | I-35 Roadside</title>
+<meta name="description" content="24-hour mobile diesel mechanic and gooseneck trailer repair in Dallas, Denton and on I-35. Tires, brakes, leaf springs, wiring. Call (945) 385-7272.">
 <link rel="canonical" href="https://i35roadside.com/">
 <meta name="theme-color" content="#006b3f">
 <meta property="og:type" content="website">
@@ -19,6 +19,7 @@
   "@type": ["AutoRepair", "EmergencyService"],
   "@id": "https://i35roadside.com/#business",
   "name": "I-35 Roadside",
+  "description": "24-hour mobile diesel mechanic and trailer repair: gooseneck, flatbed and hot shot trailers plus Ford, Ram and Chevy pickups in Dallas, Denton and along I-35.",
   "url": "https://i35roadside.com/",
   "telephone": "+1-945-385-7272",
   "email": "dispatch@i35roadside.com",
@@ -38,6 +39,8 @@
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Trailer wheel bearing replacement"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Leaf spring and hanger replacement"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Trailer lights and wiring repair"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gooseneck and 5th wheel hitch repair"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile diesel mechanic"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Ford, Ram and Chevrolet brake service"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Pickup tire change"}},
       {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mobile oil change"}},
@@ -104,6 +107,9 @@ p{margin:0 0 1em;max-width:62ch}
 .btn-main{background:var(--ink);color:var(--white)}
 .btn-alt{background:var(--white);border:2px solid var(--ink)}
 .btn:hover{opacity:.88}
+.text-note{align-self:center;color:var(--road);font-weight:700}
+.desk-only{display:none}
+@media (hover:hover) and (pointer:fine){.sms-only{display:none}.desk-only{display:inline}}
 
 section{padding:64px 0}
 .lead{color:var(--road);font-size:1.12rem}
@@ -134,8 +140,8 @@ ol.steps b{display:block;font-size:1.1rem}
 ol.steps span{color:var(--road)}
 
 /* faq */
-details{border-bottom:1px solid var(--shoulder);padding:16px 0}
-summary{cursor:pointer;font-weight:700;font-size:1.08rem}
+details{border-bottom:1px solid var(--shoulder);padding:6px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;padding:10px 0}
 details p{color:var(--road);margin:8px 0 0}
 
 /* contact */
@@ -155,13 +161,14 @@ textarea{min-height:110px}
 button.btn{border:0;cursor:pointer;font-family:inherit;justify-self:start}
 .small{font-size:.92rem;color:var(--road)}
 
-footer{background:var(--sign);color:#fff;padding:28px 0 100px}
+footer{background:var(--sign);color:#fff;padding:28px 0}
+@media (max-width:720px){footer{padding-bottom:110px}}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer a{text-decoration:none;font-weight:700}
 
 /* phone bar on mobile */
-.callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--caution);text-align:center;padding:14px 12px calc(14px + env(safe-area-inset-bottom))}
-.callbar a{font-weight:800;font-size:1.15rem;text-decoration:none;color:var(--ink)}
+.callbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--caution);text-align:center;padding-bottom:env(safe-area-inset-bottom)}
+.callbar a{display:block;padding:16px 12px;font-weight:800;font-size:1.1rem;text-decoration:none;color:var(--ink)}
 @media (max-width:720px){.callbar{display:block}.bar-phone{display:none}}
 </style>
 </head>
@@ -201,7 +208,8 @@ footer a{text-decoration:none;font-weight:700}
     </div>
     <div class="posts">
       <a class="btn btn-main" href="tel:+19453857272">Call for help</a>
-      <a class="btn btn-alt" href="sms:+19453857272?&body=Broke%20down%20at%3A%20">Text us your location</a>
+      <a class="btn btn-alt sms-only" href="sms:+19453857272?&body=Broke%20down%20at%3A%20">Text us your location</a>
+      <span class="desk-only text-note">Or text your location to (945) 385-7272</span>
     </div>
   </div>
 </section>
@@ -209,7 +217,7 @@ footer a{text-decoration:none;font-weight:700}
 <section id="services">
   <div class="wrap">
     <h2>What we fix</h2>
-    <p class="lead">We run hot shot loads ourselves, so we know what breaks on a gooseneck at 70 mph. Tell us what happened and we'll bring the parts.</p>
+    <p class="lead">Mobile diesel mechanic and trailer repair for hot shot, flatbed and gooseneck rigs. We run hot shot loads ourselves, so we know what breaks on a gooseneck at 70 mph. Tell us what happened and we'll bring the parts.</p>
     <div class="fix">
       <div>
         <h3>Trailers</h3>
@@ -218,15 +226,16 @@ footer a{text-decoration:none;font-weight:700}
           <li><b>Brakes and bearings</b><span>Electric and electric-over-hydraulic brakes, hubs, seals</span></li>
           <li><b>Leaf springs</b><span>Broken springs, hangers, equalizers, U-bolts, shackles</span></li>
           <li><b>Lights and wiring</b><span>7-pin plugs, shorts, junction boxes, breakaway battery</span></li>
-          <li><b>Everything else</b><span>Jacks, ramps, fenders, couplers. Flatbed, gooseneck, bumper-pull, car hauler, dump</span></li>
+          <li><b>Gooseneck and 5th wheel hitches</b><span>Couplers, ball and hitch problems, safety chains</span></li>
+          <li><b>Everything else</b><span>Jacks, ramps, fenders. Flatbed, gooseneck, bumper-pull, car hauler, dump, equipment</span></li>
         </ul>
       </div>
       <div>
         <h3>Ford, Ram and Chevy pickups</h3>
         <ul>
-          <li><b>Brakes</b><span>Pads, rotors and calipers, half-ton through dually</span></li>
+          <li><b>Brakes</b><span>Pads, rotors and calipers on F-250/F-350, Ram 2500/3500 and Silverado/Sierra HD, half-ton through dually</span></li>
           <li><b>Tires</b><span>Flat and blowout changes on the spot</span></li>
-          <li><b>Oil changes</b><span>Gas and diesel, at your yard, job site or truck stop</span></li>
+          <li><b>Oil changes</b><span>Powerstroke, Cummins and Duramax diesels plus gas engines, at your yard, job site or truck stop</span></li>
           <li><b>Batteries</b><span>Jump starts and replacements</span></li>
         </ul>
       </div>
