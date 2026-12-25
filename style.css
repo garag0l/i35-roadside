@@ -57,11 +57,9 @@ section{padding:64px 0}
 .lead{color:var(--road);font-size:1.12rem}
 
 /* what we fix */
-.fix{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:28px}
+.fix{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:28px}
+@media (max-width:1000px){.fix{grid-template-columns:1fr 1fr}}
 @media (max-width:720px){.fix{grid-template-columns:1fr;gap:28px}}
-.fix h3 a{text-decoration:none}
-.fix h3 a{text-decoration:none}
-.fix h3 a{text-decoration:none}
 .fix h3 a{text-decoration:none}
 .fix h3 a{text-decoration:none}
 .fix h3 a{text-decoration:none}
